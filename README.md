@@ -4,20 +4,29 @@
   </a>
 </div>
 
-<h3 align="center">I am a young Software Developer and Graphic Designer</h3>
+<h3 align="center">22-year-old Software Developer & Graphic Designer</h3>
 
 <br/>
 
 <div align="center">
-  CEO of Bautic Studios, Cosly Studios and Novation Hosting. Get our services with total security and confidence.
-  <br/>
-  Graphic design - Development (Bots and Plugins) - Configured (Discord and Minecraft)
-  <br/>
-  MySql data center management - Graphic designer
+  <p>
+    <strong>CEO</strong> of <strong>Bautic Studios</strong>, <strong>Cosly Studios</strong>, and <strong>Novation Hosting</strong>.<br/>
+    Get our services with total security and confidence.
+  </p>
+  <p>
+    🎨 <strong>Graphic Design</strong> (Affinity Designer & Adobe Suite) &nbsp;|&nbsp;
+    💻 <strong>Development</strong> (Web, Bots & Plugins) <br/>
+    ⚙️ <strong>Configuration</strong> (Discord & Minecraft) &nbsp;|&nbsp;
+    🗄️ <strong>MySQL Database Management</strong>
+  </p>
 </div>
 
-<h2 align="center">  </h2>
+<br/>
+
+<h3 align="center">🛠️ Tech Stack & Tools</h3>
 
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=java,nodejs,idea,vscode,html,css,php,bots,discord,ps,ae,ai,bash,eclipse,figma,github,js,mysql" />
+  <img src="https://skillicons.dev/icons?i=py,php,laravel,java,nodejs,js,html,css,mysql,bash,eclipse,idea,vscode,github,discord,bots,ps,ai,ae,figma&perline=10" alt="Tech Stack Icons" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Affinity%20Designer-1B72BE?style=for-the-badge&logo=affinitydesigner&logoColor=white" alt="Affinity Designer" />
 </div>
